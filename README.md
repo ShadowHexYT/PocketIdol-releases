@@ -8,7 +8,8 @@ Download the **x64 setup.exe** from the [latest release](https://github.com/Shad
 
 ## Add your collection
 
-- Open an album to mark cards by hand or use **Live scan** to scan cards, binder pages, album barcodes and saved cover art. Card matching needs reference pictures. Import your own template or add photos first.
+- Open an album to mark cards by hand or use **Live scan** to scan cards, binder pages, album barcodes and saved cover art. Choose a group under **Search in** to narrow suggestions. Keep all four corners of the card in the guide or press **Space** to scan immediately.
+- Matching needs a picture of the exact print. Use **Scan library** to load a PocketIdol album pack exported with pictures. Library matches always wait for confirmation. Choose **Add one** to save just that card. A miss lets you retry or search the checklist by hand. **Use a photo instead** keeps your filter.
 - Choose **Albums & merch** and then **Lightsticks** for the group checklist. Scan a box, link a new barcode or add an upright reference photo in **Edit**. Confirm the model before adding an unboxed lightstick.
 - Track duplicates, wishlists, trades and sales. Use **Just checks** to check a trade without adding a copy. Camera frames are discarded after matching.
 
@@ -22,4 +23,4 @@ The estimate uses your value first, then the median of available asking prices, 
 
 ## Back up your collection
 
-Create a `.pocketidol` backup from Settings. It contains your local collection, photos, purchase costs and price history. Restoring replaces the collection on that device. Use version 0.4.0 or later to restore a backup made with this release.
+Create a `.pocketidol` backup from Settings. It contains your local collection, photos, purchase costs and price history. Restoring replaces the collection on that device. Use version 0.4.0 or later to restore a backup made with this release. Scan library packs stay separate on this device. Keep the original picture packs to load them on another PC.
