@@ -3,7 +3,7 @@
   "id": "pocketidol",
   "name": "PocketIdol",
   "type": "app",
-  "description": "Scan K-pop photocards, albums and lightsticks with a webcam or iPhone Safari. Search store offers offline, compare completed sales and track collection value.",
+  "description": "Scan K-pop photocards, albums and lightsticks with a webcam or iPhone Safari. Download price packs, compare store and resale asks, and track confirmed sales and collection value.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
