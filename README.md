@@ -10,6 +10,8 @@ Download the **x64 setup.exe** from the [latest release](https://github.com/Shad
 
 **Collection** shows your favorite groups, progress and recent purchases above the album browser. Open a group to add it to favorites. Choose **See all** beside recent purchases for additions and scan sessions, including copies without a recorded cost.
 
+- Open a card for a full-window view. Click the photo to enlarge it. Use the arrow keys to move through filtered prints and Escape to return. Prices on the grid identify tracked asks, your own value or a sale average.
+- Lightstick photos load from external product sources when available. Your pictures take priority. The scanner uses local references.
 - Open **Missing pictures** on Collection or a group page. Filter by group or member and choose **Review** to see the matching slots. A checklist gives you names and editions. Identifying an exact print by sight requires a reference.
 - **Import pack** previews a checklist before saving. It fills gaps by default. You can also refresh checklist details. Your pictures, hidden cards, quantities and prices stay in place.
 - **Scan library** keeps reference pictures separate. You can load a newer picture pack for the same release, review how many pictures it adds, replaces or keeps, and confirm the update. A partial update keeps the other prints.
@@ -25,6 +27,14 @@ Download the **x64 setup.exe** from the [latest release](https://github.com/Shad
 - Track duplicates, wishlists, trades and sales. Use **Just checks** to check a trade without adding a copy. Camera frames are discarded after matching.
 
 ## Scan straight to your PC
+
+**Safari camera** works over private Wi-Fi without an iPhone app or Apple developer account. Choose **Scan to PC**, select your home connection, and follow the certificate setup instructions. Transfer only **PocketIdol.cer** to your iPhone through a trusted channel. Never share the private key. Install the profile and [enable certificate trust](https://support.apple.com/en-us/102390) only for the certificate you created. Choose **Start session** and scan the QR code with iPhone Camera. Never bypass a certificate warning.
+
+Choose a group or album, tap **Start camera**, then **Capture**. Confirm the print and choose **Add to PC**. The PC matches the cropped picture and keeps the inventory. After a disconnect check recent PC scans before adding the same copy again. Keep your PC address stable. Renew the setup if the IP changes or after a year.
+
+### Existing native iPhone app
+
+For this option choose **iPhone app** in the connection panel.
 
 Use **PocketIdol 0.9.0 or newer on both devices**. Install the iPhone app separately. The Windows download does not include an iPhone app.
 
@@ -54,7 +64,9 @@ The estimated gain or loss compares copies with both a known cost and a value. A
 
 The history chart follows your saved prices and inventory changes. Gaps mark periods without a price. **Price changes** compares recorded asking prices. **Duplicates** estimates what extra copies could sell for before fees, using tracked offers or your past sales. **Wishlist** estimates the cost of priced items you still want. **My sales** shows your actual recorded sales.
 
-Use **Find prices** to search Hallyu Superstore, Music Plaza, Choice Music LA, Kpopalbums and hello82, or paste a product link from one of those stores. Check the exact member, edition or model and choose **Track price**. **Refresh prices** checks the linked product and variant only when you tap it. An unavailable variant drops out of the estimate. If a store blocks a request, is offline or quotes another currency, your last saved price stays in place. Search words go to the stores. A product link goes only to its store. Photos and purchase costs stay local.
+Select up to 20 cards in an album and choose **Find prices** to compare individual photocard offers. Home also offers a starting list of unpriced prints. Check the listing against the exact photo before tracking. Home charts copy history until you have values.
+
+Use **Find prices** to search KPOPSEOULCITY, Lilakshop, IPBY, Hallyu Superstore, Music Plaza, Choice Music LA, Kpopalbums and hello82, or paste a product link from one of those stores. Check the exact member, edition or model and choose **Track price**. **Refresh prices** checks the linked product and variant only when you tap it. An unavailable variant drops out of the estimate. If a store blocks a request, is offline or quotes another currency, your last saved price stays in place. Search words go to the stores. A product link goes only to its store. Photos and purchase costs stay local.
 
 The estimate uses your value first, then the median of available asking prices, then your average recorded sale. **Market only** shows just the asking prices. Prices exclude tax and shipping. Totals use the selected currency without conversion. Unpriced items stay visible and do not count toward the estimate.
 
