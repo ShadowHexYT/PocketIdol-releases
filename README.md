@@ -17,6 +17,15 @@ Download the **x64 setup.exe** from the [latest release](https://github.com/Shad
 - **Scan library** keeps reference pictures separate. You can load a newer picture pack for the same release, review how many pictures it adds, replaces or keeps, and confirm the update. A partial update keeps the other prints.
 - In an album, choose **Select**. Pick individual cards or select all matching prints, choose an action and check how many are eligible. Moving or adding copies changes one per selected print. One Undo reverses the batch.
 
+## Organize your prints
+
+- Choose **My folders** to browse a custom selection. Use **Folders** on a card or bulk selection to create a folder, add prints or remove them. Removing a folder keeps every print.
+- Open **Members** for completion by release, **Recent** for the latest prints still held or **Duplicates** for prints with spare copies. Choose a size or save a named filter on an album. Click **Add back photo** on a card to enable flipping. A back photo is private collection data and stays out of shared checklists.
+- Use **Add with cost** for a copy in hand. In bulk mode the cost applies to each eligible print. Use **Incoming** for a paid order that has yet to arrive. Add one entry per copy. Mark it **Received** to add it to inventory. Undo restores its pending status. The full backup includes order details.
+- Drag a copy to an empty binder pocket or use the placement buttons. **Share list** copies a PNG with up to 30 prints per page, including labels and trade, sale or wishlist status. Check the image before posting. Custom folder names appear on the image.
+- Add reusable terms to the listing template in card details. The sales ledger supports shipping and fees per sale. Profit uses the purchase cost of the oldest eligible copy. Unknown purchase costs stay unknown. Enter expenses before relying on the result.
+- Supported covers and lightstick photos are cached locally after loading, up to 256 MiB. Display artwork is separate from scanner pictures and backups. The missing-picture finder opens an external image search only on request.
+
 ## Scan and collect
 
 - Open an album to mark cards by hand or use **Live scan** to scan cards, binder pages, album barcodes and saved cover art. Opening Scan from a group or album starts with that selection. Use **Search in** to change it.
@@ -30,7 +39,7 @@ Download the **x64 setup.exe** from the [latest release](https://github.com/Shad
 
 **Safari camera** works over private Wi-Fi without an iPhone app or Apple developer account. Choose **Scan to PC**, select your home connection, and follow the certificate setup instructions. Transfer only **PocketIdol.cer** to your iPhone through a trusted channel. Never share the private key. Install the profile and [enable certificate trust](https://support.apple.com/en-us/102390) only for the certificate you created. Choose **Start session** and scan the QR code with iPhone Camera. Never bypass a certificate warning.
 
-Choose a group or album, tap **Start camera**, then **Capture**. Confirm the print and choose **Add to PC**. The PC matches the cropped picture and keeps the inventory. After a disconnect check recent PC scans before adding the same copy again. Keep your PC address stable. Renew the setup if the IP changes or after a year.
+Choose a group or album, then **Auto stack** or **Manual**. Start the camera. Auto sends cropped frames while scanning and pauses to compare the scan with matches. Manual sends one picture when you tap Capture. Confirm the print and choose **Add to PC**. The PC matches the cropped picture and keeps the inventory. After a disconnect check recent PC scans before adding the same copy again. Keep your PC address stable. Renew the setup if the IP changes or after a year.
 
 ### Existing native iPhone app
 
@@ -66,7 +75,9 @@ The history chart follows your saved prices and inventory changes. Gaps mark per
 
 Select up to 20 cards in an album and choose **Find prices** to compare individual photocard offers. Home also offers a starting list of unpriced prints. Check the listing against the exact photo before tracking. Home charts copy history until you have values.
 
-Use **Find prices** to search KPOPSEOULCITY, Lilakshop, IPBY, Hallyu Superstore, Music Plaza, Choice Music LA, Kpopalbums and hello82, or paste a product link from one of those stores. Check the exact member, edition or model and choose **Track price**. **Refresh prices** checks the linked product and variant only when you tap it. An unavailable variant drops out of the estimate. If a store blocks a request, is offline or quotes another currency, your last saved price stays in place. Search words go to the stores. A product link goes only to its store. Photos and purchase costs stay local.
+Choose **Refresh collection** on Collection value to check tracked listings and search for unpriced owned items. This ignores filters. Participating stores receive product names and listing identifiers. Review suggested matches individually. Confidence reflects the number of independent stores, price age and spread. It cannot establish print identity or a completed sale. The eBay sold shortcut opens an external search.
+
+Use **Find prices** to search supported stores including K-Pop Bazaar for AUD, KPOP GRADED for graded prints, KPOPSEOULCITY, Lilakshop, IPBY, Hallyu Superstore, Music Plaza, Choice Music LA, Kpopalbums and hello82, or paste a product link from one of those stores. Check the exact member, edition or model and choose **Track price**. **Refresh prices** checks the linked product and variant only when you tap it. An unavailable variant drops out of the estimate. If a store blocks a request, is offline or quotes another currency, your last saved price stays in place. Search words go to the stores. A product link goes only to its store. Photos and purchase costs stay local.
 
 The estimate uses your value first, then the median of available asking prices, then your average recorded sale. **Market only** shows just the asking prices. Prices exclude tax and shipping. Totals use the selected currency without conversion. Unpriced items stay visible and do not count toward the estimate.
 
