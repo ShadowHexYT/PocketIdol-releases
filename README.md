@@ -6,9 +6,18 @@ Scan K-pop photocards, album versions and lightsticks, then see what you own and
 
 Download the **x64 setup.exe** from the [latest release](https://github.com/ShadowHexYT/PocketIdol-releases/releases/latest) or install PocketIdol from FrozenKingdom. If you already use PocketIdol 0.3.0 or later, open Settings and choose **Check for updates**. This repository distributes the Windows installer.
 
-## Add your collection
+## Start with your collection
 
-- Open an album to mark cards by hand or use **Live scan** to scan cards, binder pages, album barcodes and saved cover art. Choose a group under **Search in** to narrow suggestions.
+**Collection** shows your favorite groups, progress and recent purchases above the album browser. Open a group to add it to favorites. Choose **See all** beside recent purchases for additions and scan sessions, including copies without a recorded cost.
+
+- Open **Missing pictures** on Collection or a group page. Filter by group or member and choose **Review** to see the matching slots. A checklist gives you names and editions. Identifying an exact print by sight requires a reference.
+- **Import pack** previews a checklist before saving. It fills gaps by default. You can also refresh checklist details. Your pictures, hidden cards, quantities and prices stay in place.
+- **Scan library** keeps reference pictures separate. You can load a newer picture pack for the same release, review how many pictures it adds, replaces or keeps, and confirm the update. A partial update keeps the other prints.
+- In an album, choose **Select**. Pick individual cards or select all matching prints, choose an action and check how many are eligible. Moving or adding copies changes one per selected print. One Undo reverses the batch.
+
+## Scan and collect
+
+- Open an album to mark cards by hand or use **Live scan** to scan cards, binder pages, album barcodes and saved cover art. Opening Scan from a group or album starts with that selection. Use **Search in** to change it.
 - Keep all four corners in the guide. **Automatic** checks steady frames. Use **On demand** or press **Space** for immediate review. Automatic additions require a strong catalog match across different frames. To add a duplicate, clear the guide for about half a second or choose **Scan this again** and confirm.
 - Check how many cards in the selection have pictures. If the exact print is missing, open **Scan library** and load an album pack exported with pictures. A library result always waits for confirmation. Choose **Add one** to save just that card. **Use a photo instead** keeps your group filter.
 - After a miss, check for glare, move back slightly to focus or choose **Find manually**. If you identify a card yourself, you can let PocketIdol remember its print for next time. The choice starts off every time. A matching signature stays on this device. Remembered results always ask for confirmation. **Scan library → Remembered prints → Forget** removes a signature without changing your inventory.
@@ -28,12 +37,12 @@ Use **PocketIdol 0.9.0 or newer on both devices**. Install the iPhone app separa
 
 The PC compares the guide image in memory against its own catalog and scan library. Only confirmed copies go into the PC collection. The iPhone’s separate collection stays unchanged. **Read PC prices** shows saved amounts. Search stores and refresh tracked prices on the PC.
 
-You can close the Windows panel and keep browsing. Choose **Disconnect iPhone** on the PC or close Scan to PC on the phone to end the session. Each code pairs one phone. If the connection drops during a save or undo, pair with the same PC again before retrying. PocketIdol checks the receipt even after you close and reopen the phone app. If pairing fails, check the selected network and iPhone permissions, then start a new session. Guest networks can block connections between devices.
+You can close the Windows panel and keep browsing. Choose **Disconnect iPhone** on the PC or close Scan to PC on the phone to end the session. Each code pairs one phone. If the connection drops during a save or undo, pair with the same PC again before retrying. PocketIdol checks the receipt even after you close and reopen the phone app. After a disconnect or expired code, choose **Get new QR code** on your computer. **Refresh networks** checks the available connections. Review the latest saved scans or open all scan sessions to check a receipt. Guest networks can block connections between devices.
 
 ## Find a card or finish a set
 
-- In **Binders**, create a binder with 4, 9 or 12 pockets per page. Select a page and an empty pocket, then choose **Place** for the copy you want. You can move it between binders. Clearing a pocket leaves the copy in your inventory.
-- Open **Sets** and choose **By set**, **By album** or **By member**. Open a missing card or add the missing cards to your wishlist. A unit appears under each member, but counts once in overall progress. Duplicates never increase completion.
+- In **Binders**, create a binder with 4, 9 or 12 pockets per page. Select a page and an empty pocket, then choose **Place** for the copy you want. You can move it between binders. Clearing a pocket leaves the copy in your inventory. **Find a copy** searches across binders. Choose **Locate** to jump there. **Print checklist** prints a page or the entire binder, including empty pockets.
+- Open **Sets** and choose **By set**, **By album** or **By member**. Open a missing card or add the missing cards to your wishlist. A unit appears under each member, but counts once in overall progress. Duplicates never increase completion. **Print checklist** includes all matching cards or just missing prints, even beyond the first page of results. The menu on an album also prints its filtered checklist.
 
 ## Track prices
 
@@ -43,7 +52,9 @@ Select an item’s total to see its price and purchase history. Check **Unpriced
 
 The estimated gain or loss compares copies with both a known cost and a value. All-time spending includes known costs for past purchases, even after a sale. Duplicate value counts the priced copies after the first one of each item.
 
-Use **Find prices** to search Hallyu Superstore, Music Plaza and Choice Music LA. Check the exact member, edition or model and choose **Track price**. **Refresh prices** checks tracked listings only when you tap it. Store searches send your search words to the stores. Photos and purchase costs stay local.
+The history chart follows your saved prices and inventory changes. Gaps mark periods without a price. **Price changes** compares recorded asking prices. **Duplicates** estimates what extra copies could sell for before fees, using tracked offers or your past sales. **Wishlist** estimates the cost of priced items you still want. **My sales** shows your actual recorded sales.
+
+Use **Find prices** to search Hallyu Superstore, Music Plaza, Choice Music LA, Kpopalbums and hello82, or paste a product link from one of those stores. Check the exact member, edition or model and choose **Track price**. **Refresh prices** checks the linked product and variant only when you tap it. An unavailable variant drops out of the estimate. If a store blocks a request, is offline or quotes another currency, your last saved price stays in place. Search words go to the stores. A product link goes only to its store. Photos and purchase costs stay local.
 
 The estimate uses your value first, then the median of available asking prices, then your average recorded sale. **Market only** shows just the asking prices. Prices exclude tax and shipping. Totals use the selected currency without conversion. Unpriced items stay visible and do not count toward the estimate.
 
