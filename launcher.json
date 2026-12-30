@@ -3,12 +3,13 @@
   "id": "pocketidol",
   "name": "PocketIdol",
   "type": "app",
-  "description": "K-pop photocard and album collection tracker",
+  "description": "Scan K-pop photocards, albums and lightsticks. Track duplicates, purchase costs and asking prices in one inventory.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
     "/S"
   ],
   "detectName": "PocketIdol",
-  "category": "K-pop"
+  "category": "Apps",
+  "icon": "icon.png"
 }
