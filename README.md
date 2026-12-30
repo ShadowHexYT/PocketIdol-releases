@@ -65,6 +65,10 @@ You can close the Windows panel and keep browsing. Choose **Disconnect iPhone** 
 
 ## Track prices
 
+Open a print to see **Prices**, **Copies**, **History** and **Details**. Original displays the unfiltered front or back. Enhanced adds light sharpening on screen. Fit uses the available space. For more detail, choose **Replace front** and crop a higher-resolution file.
+
+**Check prices** in an album searches visible prints in batches of 20. **Refresh offers** checks one item. Store checks are manual. The range shows tracked asks when available, otherwise similar offers for review. Similar offers stay local after a check and never count toward inventory until tracked. A small dated USD sample covers five WhyKiiiKiii store listings. Other releases need a manual lookup. There is no complete sales feed.
+
 Open **Collection value** to see copies, costs, prices and totals by item or group. Open any item to record what you paid per copy. When you move or sell a duplicate, the oldest copy in that status goes first.
 
 Select an item’s total to see its price and purchase history. Check **Unpriced**, **Missing cost**, **Duplicates** or **30+ days since check** to find items that need attention. **Recent additions and scan sessions** lets you revisit a batch.
@@ -75,9 +79,9 @@ The history chart follows your saved prices and inventory changes. Gaps mark per
 
 Select up to 20 cards in an album and choose **Find prices** to compare individual photocard offers. Home also offers a starting list of unpriced prints. Check the listing against the exact photo before tracking. Home charts copy history until you have values.
 
-Choose **Refresh collection** on Collection value to check tracked listings and search for unpriced owned items. This ignores filters. Participating stores receive product names and listing identifiers. Review suggested matches individually. Confidence reflects the number of independent stores, price age and spread. It cannot establish print identity or a completed sale. The eBay sold shortcut opens an external search.
+Choose **Refresh collection** on Collection value to check tracked listings and search for unpriced owned items. This ignores filters. Participating stores receive product names and listing identifiers. Review suggested matches individually. Confidence reflects the number of independent stores, price age and spread. It cannot establish print identity or a completed sale. The optional eBay sold shortcut under Details opens an external search.
 
-Use **Find prices** to search supported stores including K-Pop Bazaar for AUD, KPOP GRADED for graded prints, KPOPSEOULCITY, Lilakshop, IPBY, Hallyu Superstore, Music Plaza, Choice Music LA, Kpopalbums and hello82, or paste a product link from one of those stores. Check the exact member, edition or model and choose **Track price**. **Refresh prices** checks the linked product and variant only when you tap it. An unavailable variant drops out of the estimate. If a store blocks a request, is offline or quotes another currency, your last saved price stays in place. Search words go to the stores. A product link goes only to its store. Photos and purchase costs stay local.
+Use **Adjust search** to search supported stores including K-Pop Bazaar for AUD, KPOP GRADED for graded prints, KPOPSEOULCITY, Lilakshop, IPBY, Hallyu Superstore, Music Plaza, Choice Music LA, Kpopalbums and hello82, or paste a product link from one of those stores. Check the exact member, edition or model and choose **Track price**. **Refresh offers** checks tracked variants and searches for comparisons when you tap it. An unavailable variant drops out of the estimate. If a store blocks a request, is offline or quotes another currency, your last saved price stays in place. Search words go to the stores. A product link goes only to its store. Photos and purchase costs stay local.
 
 The estimate uses your value first, then the median of available asking prices, then your average recorded sale. **Market only** shows just the asking prices. Prices exclude tax and shipping. Totals use the selected currency without conversion. Unpriced items stay visible and do not count toward the estimate.
 
