@@ -8,7 +8,8 @@ Download the **x64 setup.exe** from the [latest release](https://github.com/Shad
 
 ## Add your collection
 
-- Open an album to mark cards by hand or use **Live scan** to scan cards, binder pages, album barcodes and saved cover art. Choose a group under **Search in** to narrow suggestions. Keep all four corners of the card in the guide or press **Space** to scan immediately.
+- Open an album to mark cards by hand or use **Live scan** to scan cards, binder pages, album barcodes and saved cover art. Choose a group under **Search in** to narrow suggestions.
+- For a single photocard, keep all four corners in the guide. Live scan straightens the picture and checks at least two camera frames before adding a copy automatically. **Space** captures one frame for you to review. To add a duplicate, clear the guide for about half a second or choose **Scan this again** and confirm.
 - Matching needs a picture of the exact print. Use **Scan library** to load a PocketIdol album pack exported with pictures. Library matches always wait for confirmation. Choose **Add one** to save just that card. A miss lets you retry or search the checklist by hand. **Use a photo instead** keeps your filter.
 - Choose **Albums & merch** and then **Lightsticks** for the group checklist. Scan a box, link a new barcode or add an upright reference photo in **Edit**. Confirm the model before adding an unboxed lightstick.
 - Track duplicates, wishlists, trades and sales. Use **Just checks** to check a trade without adding a copy. Camera frames are discarded after matching.
