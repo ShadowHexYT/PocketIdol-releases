@@ -3,7 +3,7 @@
   "id": "pocketidol",
   "name": "PocketIdol",
   "type": "app",
-  "description": "Scan K-pop photocards, albums, vinyl, lightsticks and Season’s Greetings with a PC camera or iPhone Safari. See what you own and compare saved prices in one list.",
+  "description": "Scan K-pop photocards, albums, vinyl, lightsticks and Season’s Greetings. Follow matches from iPhone Safari on your PC and compare saved prices with what you own.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
